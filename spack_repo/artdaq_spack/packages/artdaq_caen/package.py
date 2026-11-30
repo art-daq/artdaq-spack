@@ -29,6 +29,7 @@ class ArtdaqCaen(CMakePackage):
     git = "https://github.com/art-daq/artdaq-caen.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v1_04_00", commit="854385fd5ba94e62ef9d3ae54a0dcd1eb5ec11a5")
     version("v1_03_01", commit="f36eb504e42da8ac5ea4de6039862cf30725e6b8")
     version("v1_03_00", commit="1981a36040e27b27ef8f112592bd83897c03b4b9")
     version("v1_02_00", commit="eec8f095235773c078923153ab6327a8bb7efbf3")

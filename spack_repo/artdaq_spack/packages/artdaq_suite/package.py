@@ -15,6 +15,7 @@ class ArtdaqSuite(BundlePackage):
     homepage = "https://github.com/art-daq"
 
     version("develop")
+    version("v4_13_00")
     version("v4_12_00")
     version("v4_11_00")
     version("v4_10_00")
@@ -104,6 +105,26 @@ class ArtdaqSuite(BundlePackage):
         depends_on("qt")
         depends_on("librdkafka")
         depends_on("epics-base", when="+epics")
+    with when("@v4_13_00"):
+        depends_on("trace@v3_28_00")
+        depends_on("artdaq-core@v5_06_00")
+        depends_on("artdaq-utilities@v2_06_00")
+        depends_on("artdaq-mfextensions@v2_06_00")
+        depends_on("artdaq@v4_13_00")
+        depends_on("artdaq-epics-plugin@v2_04_00", when="+epics")
+        depends_on("artdaq-daqinterface@v4_11_00")
+        depends_on("artdaq-core-demo@v2_05_01", when="+demo")
+        depends_on("artdaq-database@v3_05_00", when="+db")
+        depends_on("artdaq-demo@v4_13_00", when="+demo")
+        depends_on("artdaq-caen@v1_04_00", when="+caen")
+        # External Dependencies not in art-suite
+        depends_on("swig@4.4.1")
+        depends_on("xmlrpc-c@1.64.04 +curl")
+        depends_on("curl")
+        depends_on("qt@5.15:")
+        depends_on("librdkafka@2.13.2")
+        depends_on("epics-base@7.0.9", when="+epics")
+        depends_on("mongo-cxx-driver@3.10.1 +dots_in_keys", when="+db")
     with when("@v4_12_00"):
         depends_on("trace@v3_27_00")
         depends_on("artdaq-core@v5_06_00")

@@ -31,6 +31,7 @@ class Trace(CMakePackage):
     depends_on("cetmodules@3.26.00:", type="build")
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v3_28_00", commit="9b9dadf1ce62fc89fb86267a4e8feb3d78d6ff70")
     version("v3_27_00", commit="21c3804ca075462090be0238269e4c26fcd86c22")
     version("v3_26_00", commit="1a69ecee42e416ee5b8893a12f4366bd28ad6225")
     version("v3_25_00", commit="930abe14a33a7c2dbd172217f135ca429cea1cae")

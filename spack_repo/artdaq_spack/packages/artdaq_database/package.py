@@ -23,6 +23,7 @@ class ArtdaqDatabase(CMakePackage):
     git = "https://github.com/art-daq/artdaq-database.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v3_05_00", commit="9e9fdba7118028156939ce18fae98385e74edebb")
     version("v3_04_00", commit="9b16d8af0dd248666e13a945b1ee26192703fc2f")
     version("v3_03_01", commit="da51e1ea3713d0cb62c0225d8330a9b4bf1441f9")
     version("v3_03_00", commit="eae8e23e1eae3951e730e5e98fe4bbf87884e673")

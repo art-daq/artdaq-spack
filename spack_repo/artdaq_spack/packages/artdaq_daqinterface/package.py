@@ -27,6 +27,7 @@ class ArtdaqDaqinterface(CMakePackage):
         return url.format(version)
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v4_11_00", commit="f0de95f8935f2bb57b79fcc31b2fbacce1f44f94")
     version("v4_10_00", commit="291844430ce457ed97622c5d95707d87ad2c1246")
     version("v4_09_00", commit="4078b172e01d8c0ce0e20bb5313632181232b16b")
     version("v4_08_00", commit="ced29821e2fcd871ce7286054339b2defae9cbb8")

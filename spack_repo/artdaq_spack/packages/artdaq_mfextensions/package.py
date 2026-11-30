@@ -29,6 +29,7 @@ class ArtdaqMfextensions(CMakePackage):
     git = "https://github.com/art-daq/artdaq-mfextensions.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v2_06_00", commit="8a538cc9feea9323f438c435e87685da58ec013a")
     version("v2_05_00", commit="b1bff5d2a486b98a9bfb8a8ad0446625e5e5d968")
     version("v2_04_01", commit="9d3dbd76fce29fbc243efb3e603217d5fe7eebad")
     version("v2_04_00", commit="6de2328e8e6f3cb6ff7237ad7b356b77186bc16c")

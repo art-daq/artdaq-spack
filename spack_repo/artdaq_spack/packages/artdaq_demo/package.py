@@ -29,6 +29,7 @@ class ArtdaqDemo(CMakePackage):
     git = "https://github.com/art-daq/artdaq-demo.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v4_13_00", commit="d858b6af4e52e39d964b2e040f6292953f4d108a")
     version("v4_12_00", commit="7d36a0ef08f7e57bab2193aa5680120e2eda18a1")
     version("v4_11_00", commit="77b8d2cee30871001a32c7f09d09704715a786ff")
     version("v4_10_00", commit="d761f7b7f36ede63db8e357cb31752f916c5a039")
