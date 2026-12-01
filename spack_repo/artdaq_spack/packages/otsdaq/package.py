@@ -93,6 +93,7 @@ class Otsdaq(CMakePackage):
     depends_on("trace")
     depends_on("boost")
     depends_on("curl")
+    depends_on("xdaq")
     depends_on("reredirect", when="@v2_09_00:")
     depends_on("py-rich-click", when="@v3:")
     depends_on("cppzmq")
