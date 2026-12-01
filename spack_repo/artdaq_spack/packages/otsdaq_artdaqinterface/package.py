@@ -23,7 +23,7 @@ class OtsdaqArtdaqinterface(CMakePackage):
     git = "https://github.com/art-daq/otsdaq-artdaqinterface.git"
 
     version("develop", branch="develop", get_full_repo=True, submodules=True)
-    version("v1_00_00", commit="939bbeafbbcfa75b71ac3d7e4ee7c13da0f539d9")
+    version("v1_00_00", commit="6c1f07b85739702f5405bb9e8db151efcc1a7c8c")
 
     def url_for_version(self, version):
         url = "https://github.com/art-daq/otsdaq-artdaqinterface/archive/refs/tags/{0}.tar.gz"
