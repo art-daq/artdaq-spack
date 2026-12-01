@@ -19,9 +19,7 @@ class OtsdaqArtdaqinterface(CMakePackage):
     format."""
 
     homepage = "https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki"
-    url = (
-        "https://github.com/art-daq/otsdaq-artdaqinterface/archive/refs/tags/v2_06_08.tar.gz"
-    )
+    url = "https://github.com/art-daq/otsdaq-artdaqinterface/archive/refs/tags/v2_06_08.tar.gz"
     git = "https://github.com/art-daq/otsdaq-artdaqinterface.git"
 
     version("develop", branch="develop", get_full_repo=True, submodules=True)
