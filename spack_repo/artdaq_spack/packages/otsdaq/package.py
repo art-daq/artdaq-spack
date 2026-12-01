@@ -29,7 +29,7 @@ class Otsdaq(CMakePackage):
     git = "https://github.com/art-daq/otsdaq.git"
 
     version("develop", branch="develop", get_full_repo=True)
-    version("v4_00_00", commit="d3ccd0fcf54c65f0787cb5e76a03b3509b1923e0")
+    version("v4_00_00", commit="501bb4f5e0d6804e765dc5d4912e7e148f43a1fe")
     version("v3_12_00", commit="ae3a632de80704772252e15fb77d364a26bf6503")
     version("v3_11_00", commit="373549ed743e1af7302b5c3f9beea1dd4fb7f99c")
     version("v3_10_00", commit="c5f1c532b908c7c4e8d247c68afa4383f21378c7")
