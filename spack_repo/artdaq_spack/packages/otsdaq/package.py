@@ -29,6 +29,7 @@ class Otsdaq(CMakePackage):
     git = "https://github.com/art-daq/otsdaq.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v4_00_00", commit="d3ccd0fcf54c65f0787cb5e76a03b3509b1923e0")
     version("v3_12_00", commit="ae3a632de80704772252e15fb77d364a26bf6503")
     version("v3_11_00", commit="373549ed743e1af7302b5c3f9beea1dd4fb7f99c")
     version("v3_10_00", commit="c5f1c532b908c7c4e8d247c68afa4383f21378c7")
@@ -83,8 +84,15 @@ class Otsdaq(CMakePackage):
     depends_on("c", type="build")
     depends_on("cxx", type="build")
 
+    # find_package calls in CMakeLists.txt
     depends_on("cetmodules@3.26.00:", type="build")
-    depends_on("xdaq")
+    depends_on("openssl")
+    depends_on("cetlib")
+    depends_on("fhicl-cpp")
+    depends_on("messagefacility")
+    depends_on("trace")
+    depends_on("boost")
+    depends_on("curl")
     depends_on("reredirect", when="@v2_09_00:")
     depends_on("py-rich-click", when="@v3:")
     depends_on("cppzmq")

@@ -29,6 +29,7 @@ class OtsdaqDemo(CMakePackage):
     git = "https://github.com/art-daq/otsdaq-demo.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("v4_00_00", commit="9181dfbf3185eac02c8549b748794df6baf8773a")
     version("v3_12_00", commit="2c5181d6db257bbd9fec1ec7fcb1b236f4729656")
     version("v3_11_00", commit="c1870b9634b0969f525251e0fe04409d54da1734")
     version("v3_10_00", commit="7e79682910159f34ef548ec0529c0a70830d5eeb")
@@ -89,6 +90,7 @@ class OtsdaqDemo(CMakePackage):
     depends_on("otsdaq-utilities@v3_00_00:,develop", when="@v3_00_00:,develop")
     depends_on("otsdaq-components@:v2_99_00", when="@:v2_99_00")
     depends_on("otsdaq-components@v3_00_00:,develop", when="@v3_00_00:,develop")
+    depends_on("otsdaq-artdaqinterface", when="@v4_00_00:,develop")
     depends_on("artdaq-suite")
 
     def cmake_args(self):
