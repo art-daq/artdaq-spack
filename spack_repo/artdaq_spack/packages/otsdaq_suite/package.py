@@ -130,7 +130,7 @@ class OtsdaqSuite(BundlePackage):
         depends_on("libpqxx")
         depends_on("xdaq")
         depends_on("reredirect")
-    with when("@4_00_00"):
+    with when("@v4_00_00"):
         depends_on("otsdaq@v4_00_00")
         depends_on("otsdaq-utilities@v4_00_00")
         depends_on("otsdaq-components@v4_00_00")
