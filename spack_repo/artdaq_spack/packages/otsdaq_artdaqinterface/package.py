@@ -50,7 +50,7 @@ class OtsdaqArtdaqinterface(CMakePackage):
     depends_on("artdaq-core")
     depends_on("artdaq")
 
-    depends_on("otsdaq@v3_00_00:,develop", when="@v3_00_00:,develop")
+    depends_on("otsdaq@v4_00_00:,develop", when="@v1_00_00:,develop")
     depends_on("artdaq-suite")
 
     #    depends_on("xsd") #for ECLWriter
